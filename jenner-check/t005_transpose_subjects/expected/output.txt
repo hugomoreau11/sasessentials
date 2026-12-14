@@ -1,0 +1,40 @@
+                                                     Original data                 20:08 Monday, December 14, 2026     1
+
+                                          Obs    sub1    sub2    sub3    sub4
+
+                                           1      12      21      13      14
+                                           2      13      21      13      46
+                                           3      21      42      67      89
+                                           4      12      56      88      22
+                                           5      m       f       f       m
+
+
+                                                       Transposed                  20:08 Monday, December 14, 2026     2
+
+                               Obs    _NAME_    info1    info2    info3    info4    info5
+
+                                1      sub1      12       13       21       12        m
+                                2      sub2      21       21       42       56        f
+                                3      sub3      13       13       67       88        f
+                                4      sub4      14       46       89       22        m
+
+
+                                                 Transposed and renamed            20:08 Monday, December 14, 2026     3
+
+                                    Obs    subject    t1    t2    t3    t4    gender
+
+                                     1      sub1      12    13    21    12      m
+                                     2      sub2      21    21    42    56      f
+                                     3      sub3      13    13    67    88      f
+                                     4      sub4      14    46    89    22      m
+
+
+                                          Transposed, renamed and changed type     20:08 Monday, December 14, 2026     4
+
+                                    Obs    subject    t1    t2    t3    t4    gender
+
+                                     1      sub1      12    13    21    12      m
+                                     2      sub2      21    21    42    56      f
+                                     3      sub3      13    13    67    88      f
+                                     4      sub4      14    46    89    22      m
+

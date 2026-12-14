@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_weight_informat_print_id",
+  "source_file": "sas_essentials.sas",
+  "source_blob_sha": "72444ed1f45da1d903c9747719fe9ecae542a596",
+  "source_commit": "78a9d7a3f0509ccd00974395394dbcded8b6c88a",
+  "notes": "Rat weight data with MMDDYY10. informat and PROC PRINT ID (book p.210); script.sas is a verbatim excerpt of the source file; autoexec caps rows"
+}

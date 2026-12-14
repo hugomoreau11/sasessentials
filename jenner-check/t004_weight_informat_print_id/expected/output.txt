@@ -1,0 +1,12 @@
+                                                   The Jenner System               20:08 Monday, December 14, 2026     1
+
+                                      rat_                  wt_
+                                       id         mdate    grams    trt    pinkeye
+
+                                      001     03FEB2009      93      A        Y
+                                      002     04FEB2009      87      B        N
+                                      003     04FEB2009     103      A        Y
+                                      005     07FEB2009      99      A        Y
+                                      006     08FEB2009      96      B        N
+                                      008     11FEB2009      91      B        Y
+

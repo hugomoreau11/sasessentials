@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_means_missing",
+  "source_file": "sas_essentials.sas",
+  "source_blob_sha": "72444ed1f45da1d903c9747719fe9ecae542a596",
+  "source_commit": "78a9d7a3f0509ccd00974395394dbcded8b6c88a",
+  "notes": "PROC MEANS over inline datalines with a missing value (book p.45); script.sas is a verbatim excerpt of the source file; autoexec caps rows"
+}

@@ -1,0 +1,110 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          *=======================================;
+5          *HonE - p.240;
+6          *---------------------------------------;
+7
+8          data subjects;
+9          	input sub1 $ sub2 $ sub3 $ sub4 $;
+10         	datalines;
+16         ;
+
+NOTE: The data set WORK.SUBJECTS has 5 observations and 4 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+17         title "Original data";
+18         proc print data=subjects;
+19         run;
+
+NOTE: There were 5 observations read from the data set WORK.SUBJECTS.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+20
+21         proc transpose data=subjects out=transposed prefix=info;
+22         	var sub1 sub2 sub3 sub4;
+23         run;
+NOTE: The data set WORK.TRANSPOSED has 4 observations and 6 variables.
+NOTE: PROCEDURE TRANSPOSE used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+24
+25         title "Transposed";
+26         proc print data=transposed;
+27         run;
+
+NOTE: There were 4 observations read from the data set WORK.TRANSPOSED.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+28
+29         data transposed_renamed;
+30         	set transposed;
+31         	rename _name_=subject info1=t1 info2=t2 info3=t3 info4=t4 info5=gender;
+32         run;
+
+NOTE: There were 4 observations read from the data set WORK.TRANSPOSED.
+NOTE: The data set WORK.TRANSPOSED_RENAMED has 4 observations and 6 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+33
+34         title "Transposed and renamed";
+35         proc print data=transposed_renamed;
+36         run;
+
+NOTE: There were 4 observations read from the data set WORK.TRANSPOSED_RENAMED.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+37
+38         data transposed_renamed_type_changed;
+39         	set transposed;
+40         	subject = _name_;
+41         	t1 = input(info1, 5.);
+42         	t2 = input(info2, 5.);
+43         	t3 = input(info3, 5.);
+44         	t4 = input(info4, 5.);
+45         	gender = input(info5, $1.);
+46         	drop _name_ info1 info2 info3 info4 info5;
+47         run;
+
+NOTE: There were 4 observations read from the data set WORK.TRANSPOSED.
+NOTE: The data set WORK.TRANSPOSED_RENAMED_TYPE_CHANGED has 4 observations and 6 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+48
+49         title "Transposed, renamed and changed type";
+50         proc print data=transposed_renamed_type_changed;
+51         var subject t1 t2 t3 t4 gender;
+52         run;
+
+NOTE: There were 4 observations read from the data set WORK.TRANSPOSED_RENAMED_TYPE_CHANGED.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+53         title;
+54
+55         *---------------------------------------;
+56
+57

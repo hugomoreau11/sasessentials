@@ -1,0 +1,10 @@
+                                                   The Jenner System               20:08 Monday, December 14, 2026     1
+
+                                         Obs     Q1     Q2     Q3     Q4     Q5
+
+                                          1     Yes     No    Yes    Yes     No
+                                          2      No    Yes    Yes    Yes     No
+                                          3      No     No     No    Yes    Yes
+                                          4     Yes    Yes    Yes    Yes    Yes
+                                          5     Yes    Yes    Yes     No    Yes
+
